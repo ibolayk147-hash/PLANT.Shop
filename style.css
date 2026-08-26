@@ -1,0 +1,459 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: #4B5563;
+}
+
+header ul {
+    display: flex;
+    gap: 60px;
+}
+header li:hover { 
+    font-weight: 900;
+   transform: scaleX(1.1);
+   color: black;
+}
+
+header {
+    display: flex;
+    gap: 250px;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    max-height: 40px;
+    margin-top: 25px;
+}
+
+.header-btn button {
+    width: 100px;
+    height: 35px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    background-color: #46A358;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+.header-btn button:hover {
+    transform: scale(1.1);
+}
+.header-btn {
+    display: flex;
+    gap: 30px;
+}
+
+main {
+    display: flex;
+    gap: 150px;
+}
+
+.main-box h4 {
+font-weight: 500;
+font-size: 18px;
+margin-bottom: 10px;
+color: #3D3D3D;
+}
+
+.main-box h1 {
+font-weight: 900;
+font-size: 70px;
+margin-bottom: 10px;
+color: #3D3D3D;
+}
+
+.main-box p{ 
+font-weight: 900;
+font-size: 14px;
+margin-bottom: 10px;
+color: #727272;
+}
+
+.main-box {
+    margin-top: 100px;
+}
+.main-box button {
+        width: 140px;
+    height: 40px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    background-color: #46A358;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 30px;
+}
+
+.main-box button:hover {
+    transform: scale(1.1);
+}
+ 
+.plants {
+    margin-top: 50px;
+}
+
+.plant-catagories {
+    width: 260px;
+    height: 380px;
+    padding: 20px;
+    background-color: white;
+}
+
+.plant-catagories h4 {
+  font-weight: 900;
+font-size: 18px;
+margin-bottom: 10px;
+color: #3D3D3D;  
+}
+
+
+
+.plant-p:hover {
+    color: #46A358;
+    transform: scale(1.1);
+}
+
+.plant-p {
+    display: flex;
+    gap: 100px;
+    color: #3D3D3D;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.plant-p-seed {
+    display: flex;
+    gap: 150px
+}
+.plant-price button {
+        width: 90px;
+    height: 35px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    background-color: #46A358;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+}
+
+.plant-price {
+    margin-top: 30px;
+}
+
+.plant-price h5 {
+     font-weight: 900;
+font-size: 18px;
+margin-bottom: 10px;
+color: #3D3D3D; 
+
+}
+
+.plant-price span {
+font-weight: 900;
+font-size: 30px;
+margin-bottom: 10px;
+color: #46A358; 
+margin-bottom: 20px;
+}
+
+.plant-price h6 {
+font-weight: 900;
+font-size: 16px;
+margin-bottom: 10px;
+color: #46A358; 
+margin-bottom: 10px;
+}
+
+.plant-box1{
+    display: flex;
+    gap: 50px;
+}
+.plant-box2{
+    display: flex;
+    gap: 50px;
+    margin-top: 100px;
+}
+.plant-box3{
+    display: flex;
+    gap: 50px;
+    margin-top: 100px;
+}
+
+.plants {
+    display: flex;
+    gap: 50px;
+}
+
+
+.plants img {
+    width: 250px;
+    height: 250px;
+}
+
+.plant-box {
+    flex-direction: column;
+
+}
+
+.plant-boxes {
+    flex-wrap: wrap;
+}
+
+.plants h2 {
+         font-weight: 900;
+font-size: 18px;
+margin-top: 20px;
+color: #3D3D3D; 
+}
+
+.plant-catagories img {
+    width: 300px;
+    height: 450px;
+    margin-right: 30px;
+}
+
+
+.plant-info {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    width: 550px;
+    height: 250px;
+}
+
+.plant-text {
+    display: flex;
+    gap: 50px;
+}
+
+.plant-info img {
+    width: 250px;
+    height: 250px;
+}
+
+.plant-info1 h3 {
+    font-size: 20px;
+    color: #121212;
+margin-bottom: 10px;
+}
+
+.plant-info1 {
+    margin-top: 70px;
+}
+.plant-info1 p{ 
+ font-weight: 900;
+font-size: 12px;
+margin-bottom: 15px;
+color: #3D3D3D
+}
+
+.plant-info1 button {
+        width: 120px;
+    height: 40px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: #46A358;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+}
+.blog img {
+    width: 240px;
+    height: 200px;
+}
+
+.blog h2 {
+font-weight: 700;
+font-size: 30px;
+text-align: center;
+color: #3D3D3D;
+}
+
+.blog p {
+font-weight: 400;
+font-size: 14px;
+text-align: center;
+margin-top: 20px;
+margin-bottom: 35px;
+color: #727272;
+}
+
+.blog-boxes {
+    display: flex;
+    gap: 80px;
+}
+
+
+.blog-box {
+    display: flex;
+    flex-direction: column;
+}
+.blog-box span {
+font-weight: 500;
+font-size: 14px;
+margin-top: 10px;
+color: #46A358;
+}
+
+.blog-box h3 {
+font-weight: 700;
+font-size: 20px;
+color: #3D3D3D;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+.blog-box h4 {
+font-weight: 400;
+font-size: 14px;
+color: #727272;
+}
+
+.blog-box button {
+            width: 120px;
+    height: 40px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    color: #121212;
+    margin-top: 10px;
+}
+
+.blog-box button:hover {
+    color: #46A358;
+    transform: scale(1.1);
+    background-color: whitesmoke;
+}
+
+.cactus1 {
+    /* display: flex;
+    flex-direction: column; */
+      width: 220px;
+    height: 200px;
+}
+
+    .cactus1 p {
+    margin-top: 40px;
+    }
+
+.plant-cactus-box {
+    width: 220px;
+    height: 200px;
+}
+.plant-cactus {
+    display: flex;
+    gap: 20px;
+    border: none;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.plant-cactus-btn p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #727272;
+}
+
+.plant-cactus-box p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #727272;
+}
+
+.plant-cactus-btn input {
+    width: 300px;
+    height: 40px;
+    border: none;
+    color: #727272;
+    font-size: 14px;
+    background-color: white;
+}
+.btn7 {
+    width: 100px;
+    height: 40px;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: #46A358;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+}
+
+
+
+.destination {
+  
+    height: 100px;
+    background-color: #d1e8d6;
+    color: #3d3d3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.destination p {
+    margin-left: 160px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #797777;
+
+}
+footer{
+    margin-top: 30px;
+    display: flex;
+    gap: 200px;
+}
+.plant-icons{
+    gap: 20px;
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.end-box p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #797777;
+}
+
+
+
+
+
+
+
